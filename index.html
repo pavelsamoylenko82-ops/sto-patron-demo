@@ -91,7 +91,10 @@
 
         <span class="hero__rule" aria-hidden="true"></span>
 
-        <p class="hero__lead" data-hero-fade>Диагностика, плановое обслуживание и ремонт легковых автомобилей с подбором запчастей. Согласовываем стоимость до начала работ.</p>
+        <p class="hero__lead" data-hero-fade>
+          <span class="hero__lead-desktop">Диагностика, плановое обслуживание и ремонт легковых автомобилей с подбором запчастей. Согласовываем стоимость до начала работ.</span>
+          <span class="hero__lead-mobile">Диагностика, ТО и ремонт легковых авто с подбором запчастей</span>
+        </p>
 
         <div class="hero__actions" data-hero-fade>
           <button class="btn btn--solid btn--lg" type="button" data-open-booking aria-haspopup="dialog">
@@ -423,7 +426,7 @@
 
             <button class="btn btn--solid btn--lg btn--block" type="submit" form="calcForm">Отправить расчёт</button>
             <p class="calc-error" id="calcError" role="alert"></p>
-            <p class="form-note">После отправки здесь появится готовый текст заявки. После запуска сайта заявки будут уходить напрямую в Viber или Telegram мастера.</p>
+            <p class="form-note">Перезвоним или напишем в Viber в течение 15 минут с готовым расчётом.</p>
           </div>
 
           <div class="form-success" data-success-for="calcForm" tabindex="-1" hidden>
@@ -443,7 +446,6 @@
               <button class="link-btn" type="button" data-success-copy>Скопировать текст</button>
               <button class="link-btn" type="button" data-success-edit>Изменить заявку</button>
             </div>
-            <p class="form-note">После запуска сайта заявки будут уходить напрямую в Viber или Telegram мастера.</p>
           </div>
         </aside>
       </div>
@@ -535,16 +537,9 @@
         </div>
 
         <div class="contacts__side reveal">
-          <a class="map-card spot" href="https://yandex.by/maps/?pt=23.705586,52.085931&amp;z=17&amp;l=map" target="_blank" rel="noopener noreferrer" aria-label="Открыть точку СТО на Яндекс Картах: 52.085931, 23.705586">
-            <span class="map-card__grid" aria-hidden="true"></span>
-            <span class="map-card__ring map-card__ring--one" aria-hidden="true"></span>
-            <span class="map-card__ring map-card__ring--two" aria-hidden="true"></span>
-            <span class="map-card__pulse" aria-hidden="true"></span>
-            <span class="map-card__pin" aria-hidden="true"></span>
-            <span class="map-card__coord">52.085931, 23.705586</span>
-            <span class="map-card__place">БРЕСТ / БУЛ. ШЕВЧЕНКО, 6</span>
-            <span class="map-card__open" aria-hidden="true">Открыть карту ↗</span>
-          </a>
+          <div class="map-card">
+            <iframe class="map-card__map" src="https://maps.google.com/maps?q=52.085931,23.705586&amp;hl=ru&amp;z=16&amp;output=embed" title="СТО PATRON АВТО на карте: Брест, бульвар Шевченко, 6" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
           <div class="contacts__tools">
             <a class="btn btn--solid btn--lg contacts__route" href="https://yandex.by/maps/?pt=23.705586,52.085931&amp;z=17&amp;l=map" target="_blank" rel="noopener noreferrer">
               Построить маршрут в Яндекс Картах
@@ -632,7 +627,7 @@
       </div>
       <button class="btn btn--solid btn--lg btn--block" type="submit">Записаться на сервис</button>
       <a class="btn btn--outline btn--block" href="viber://chat?number=%2B375339003388">Написать в Viber</a>
-      <p class="form-note">После отправки здесь появится готовый текст заявки. После запуска сайта заявки будут уходить напрямую в Viber или Telegram мастера.</p>
+      <p class="form-note">Перезвоним или напишем в Viber в течение 15 минут с готовым расчётом.</p>
     </form>
 
     <div class="form-success" data-success-for="bookingForm" tabindex="-1" hidden>
@@ -652,7 +647,6 @@
         <button class="link-btn" type="button" data-success-copy>Скопировать текст</button>
         <button class="link-btn" type="button" data-success-edit>Изменить заявку</button>
       </div>
-      <p class="form-note">После запуска сайта заявки будут уходить напрямую в Viber или Telegram мастера.</p>
     </div>
   </div>
 </dialog>
@@ -674,7 +668,7 @@
       <h3>3. Правовое основание</h3>
       <p>Согласие посетителя, которое он подтверждает отметкой в форме. Согласие можно отозвать, позвонив по телефону +375 33 900-33-88.</p>
       <h3>4. Что происходит с данными сейчас</h3>
-      <p>Текст заявки формируется в браузере посетителя. Передача мастеру происходит только по команде посетителя: через Viber или по телефону. После запуска сайта заявки будут передаваться напрямую в Viber или Telegram мастера.</p>
+      <p>Текст заявки формируется в браузере посетителя. Передача мастеру происходит только по команде посетителя: через Viber или по телефону.</p>
       <h3>5. Срок хранения и удаление</h3>
       <p>Данные, полученные мастером, используются только для обработки заявки. Порядок и срок хранения, а также сведения об операторе - полное наименование и УНП - будут указаны в обновлённой редакции политики при запуске сайта.</p>
       <h3>6. Контакты</h3>

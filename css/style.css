@@ -465,6 +465,7 @@ main[id] { scroll-margin-top: calc(var(--header-h) + 16px); }
   font-size: clamp(1rem, 1.12vw, 1.13rem);
   line-height: 1.58;
 }
+.hero__lead-mobile { display: none; }
 .hero__actions {
   display: flex;
   flex-wrap: wrap;
@@ -1452,99 +1453,21 @@ main[id] { scroll-margin-top: calc(var(--header-h) + 16px); }
 .contacts__side { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
 .map-card {
   position: relative;
-  display: block;
   min-height: clamp(300px, 29vw, 390px);
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: #0B1018;
-  color: var(--text);
-  text-decoration: none;
-  isolation: isolate;
 }
 .map-card:hover { border-color: var(--line-strong); }
-.map-card > * { z-index: 3; }
-.map-card__grid {
+.map-card__map {
   position: absolute;
-  inset: -22%;
-  z-index: 0;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
-  background-size: 52px 52px;
-  transform: rotate(-10deg);
-}
-.map-card__ring {
-  position: absolute;
-  left: 57%;
-  top: 47%;
-  border: 1px solid rgba(245, 166, 35, 0.22);
-  border-radius: 50%;
-  transform: translate(-50%, -50%);
-}
-.map-card__ring--one { width: 170px; height: 170px; }
-.map-card__ring--two { width: 330px; height: 330px; border-color: rgba(245, 166, 35, 0.11); }
-.map-card__pulse {
-  position: absolute;
-  left: 57%;
-  top: 47%;
-  width: 46px;
-  height: 46px;
-  border: 1px solid var(--amber);
-  border-radius: 50%;
-  opacity: 0;
-  transform: translate(-50%, -50%) scale(0.3);
-  animation: mapPulse 2.8s ease-out infinite;
-}
-@keyframes mapPulse {
-  0% { opacity: 0.6; transform: translate(-50%, -50%) scale(0.35); }
-  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.7); }
-}
-.map-card__pin {
-  position: absolute;
-  left: 57%;
-  top: 47%;
-  width: 13px;
-  height: 13px;
-  background: var(--amber);
-  transform: translate(-50%, -50%) rotate(45deg);
-  box-shadow: 0 0 0 8px rgba(245, 166, 35, 0.12), 0 0 0 18px rgba(245, 166, 35, 0.05);
-  transition: transform 0.5s var(--ease-spring);
-}
-.map-card:hover .map-card__pin { transform: translate(-50%, -50%) rotate(45deg) scale(1.2); }
-.map-card__coord {
-  position: absolute;
-  left: 24px;
-  top: 22px;
-  color: #E8EEF7;
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: clamp(0.84rem, 1.3vw, 1.12rem);
-  line-height: 1.2;
-  letter-spacing: 0.01em;
-  white-space: nowrap;
-  font-variant-numeric: tabular-nums;
-}
-.map-card__place {
-  position: absolute;
-  left: 24px;
-  bottom: 22px;
-  max-width: 58%;
-  color: #BCC6D5;
-  font-size: 0.66rem;
-  font-weight: 500;
-  line-height: 1.45;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-}
-.map-card__open {
-  position: absolute;
-  right: 24px;
-  bottom: 22px;
-  color: var(--amber);
-  font-size: 0.68rem;
-  font-weight: 600;
-  white-space: nowrap;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: grayscale(1) invert(0.92) contrast(0.95);
 }
 .contacts__tools { display: flex; flex-wrap: wrap; gap: 10px; }
 .contacts__route { flex: 1 1 300px; }
@@ -1832,8 +1755,6 @@ html.is-modal-open { overflow: hidden; }
   .footer__nav { grid-column: auto; grid-row: auto; justify-content: flex-start; }
   .footer__side { grid-column: auto; grid-row: auto; align-items: flex-start; text-align: left; }
   .footer__policy { text-align: left; }
-  .map-card__open { display: none; }
-  .map-card__place { max-width: 76%; }
 }
 
 @media (max-width: 560px) {
@@ -1853,6 +1774,25 @@ html.is-modal-open { overflow: hidden; }
   .calc-counter { max-width: none; }
   .hero__title { font-size: clamp(2.95rem, 16.2vw, 5.6rem); }
   .form-success__actions { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .hero,
+  .hero__inner { min-height: auto; }
+  .hero__inner {
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding-top: 96px;
+    padding-bottom: 36px;
+  }
+  .hero__lead {
+    display: block;
+    margin-bottom: 18px;
+    font-size: 0.94rem;
+    line-height: 1.45;
+  }
+  .hero__lead-desktop { display: none; }
+  .hero__lead-mobile { display: inline; }
 }
 
 @media (prefers-reduced-motion: reduce) {
