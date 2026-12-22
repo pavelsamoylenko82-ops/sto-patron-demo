@@ -1,0 +1,12 @@
+# исследование и локальные ассеты не публикуются
+research/
+assets/
+_tmp/
+
+# служебные и временные файлы
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
